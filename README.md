@@ -40,8 +40,9 @@ DevOps and Cloud Engineer with 5+ years of experience specializing in Cloud Infr
 
 ### 🎓 Certifications
 
-- Google Data Analytics Capstone
-- Selenium WebDriver with Java & TestNG Testing Framework
+- [Google Data Analytics Capstone](https://www.coursera.org/account/accomplishments/verify/FV3A7QOU4Q34)
+
+- [Selenium WebDriver with Java & TestNG Testing Framework](https://www.udemy.com/certificate/UC-49dbe9e4-28e2-43e4-8c2f-6331273efcb2/)
 
 ### 💼 Experience
 
