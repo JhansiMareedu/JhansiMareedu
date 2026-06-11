@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋, I'm Jhansi Laxmi Mareedu
 
-<!--
-**JhansiMareedu/JhansiMareedu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## DevOps & Cloud Engineer
 
-Here are some ideas to get you started:
+DevOps and Cloud Engineer with 5+ years of experience specializing in Cloud Infrastructure, CI/CD Automation, Kubernetes, Terraform, Azure, AWS, and DevOps practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Skills
+
+#### ☁️ Cloud Platforms
+- AWS (EC2, S3, RDS, EKS, IAM, VPC)
+- Microsoft Azure (AKS, VMs, Storage, Key Vault)
+
+#### 🔄 DevOps & CI/CD
+- Azure DevOps
+- Jenkins
+- GitHub Actions
+- GitLab CI/CD
+
+#### 🏗️ Infrastructure as Code
+- Terraform
+- AWS CloudFormation
+- ARM Templates
+
+#### 📦 Containerization & Orchestration
+- Docker
+- Kubernetes
+- Helm
+
+#### 🐍 Scripting
+- Python
+- Bash
+- PowerShell
+
+#### 📊 Monitoring & Observability
+- Prometheus
+- Grafana
+- CloudWatch
+- Azure Monitor
+- Splunk
+
+### 🎓 Certifications
+
+- Google Data Analytics Capstone
+- Selenium WebDriver with Java & TestNG Testing Framework
+
+### 💼 Experience
+
+- DevOps/Cloud Engineer – ServisFirst Bank
+- Associate Consultant (DevOps Engineer) – Capgemini
+- Software Developer/QA Analyst – Canara HSBC OBC
+
+### 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/jhansi-laxmi-80536528a/
+- Email: jhansilaxmi.se@gmail.com
+
+### 🌟 Currently Seeking
+
+Open to DevOps Engineer, Cloud Engineer, and Site Reliability Engineer opportunities in the United States.
